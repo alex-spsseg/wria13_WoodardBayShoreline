@@ -6,4 +6,4 @@ Live site: [All tours](https://alex-spsseg.github.io/wria13_WoodardBayShoreline/
 
 ## Tours
 
-- [SHorline Vegetation Mapping Site Visit](https://alex-spsseg.github.io/wria13_WoodardBayShoreline/index.html?tour=20260720) (visited 2026-07-20, 167 stops)
+- [Shorline Vegetation Mapping Site Visit](https://alex-spsseg.github.io/wria13_WoodardBayShoreline/index.html?tour=20260720) (visited 2026-07-20, 167 stops)

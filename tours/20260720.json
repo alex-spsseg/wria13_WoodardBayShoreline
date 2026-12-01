@@ -1,5 +1,5 @@
 {
-  "name": "SHorline Vegetation Mapping Site Visit",
+  "name": "Shorline Vegetation Mapping Site Visit",
   "sites": [
     {
       "site_id": "img_20260707_105752_00_731",
@@ -1171,7 +1171,7 @@
       "alt": -20.14
     }
   ],
-  "basemap_type": "xyz_tile",
+  "basemap_type": "esri_tile_sp",
   "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
   "overlays": [],
   "forward_label": "",
