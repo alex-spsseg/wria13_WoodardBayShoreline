@@ -1,0 +1,61 @@
+{
+  "mode": "single",
+  "format": "raw",
+  "yaw_1": 0.0,
+  "pitch_1": 0.0,
+  "yaw_2": 0.0,
+  "pitch_2": 0.0,
+  "lat": 47.13227196356723,
+  "lng": -122.84514451235039,
+  "label_1": "IMG_20260707_101722_00_722 (2026/07/07)",
+  "label_2": "",
+  "autorotate": false,
+  "hotspots_1": [
+    {
+      "yaw": 1.994366540848098,
+      "pitch": 0.0,
+      "title": "Stop 62 \u00b7 17 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260707_114826_00_786",
+      "link_icon": "ground"
+    },
+    {
+      "yaw": 5.976668160789743,
+      "pitch": 0.0,
+      "title": "Stop 60 \u00b7 26 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260707_114744_00_785",
+      "link_icon": "ground"
+    },
+    {
+      "yaw": 2.391783083509066,
+      "pitch": 0.0,
+      "title": "Stop 66 \u00b7 55 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260707_101620_00_721",
+      "link_icon": "ground"
+    }
+  ],
+  "hotspots_2": [],
+  "levels_1": [],
+  "levels_2": [],
+  "pin_style": "dot",
+  "basemap_type": "esri_tile_sp",
+  "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
+  "mobile_1": 5000,
+  "mobile_2": 0,
+  "heading_offset": 300.0,
+  "overlays": [],
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria13_WoodardBayShoreline/tiles/img_20260707_101722_00_722/",
+  "alt_checked": true,
+  "alt": -19.96
+}

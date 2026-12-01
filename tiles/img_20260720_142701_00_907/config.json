@@ -10,7 +10,30 @@
   "label_1": "IMG_20260720_142701_00_907 (2026/07/20)",
   "label_2": "",
   "autorotate": false,
-  "hotspots_1": [],
+  "hotspots_1": [
+    {
+      "yaw": 4.1491106410961045,
+      "pitch": 0.0,
+      "title": "Stop 100 \u00b7 48 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260720_142807_00_908",
+      "link_icon": "ground"
+    },
+    {
+      "yaw": 1.0641666531206446,
+      "pitch": 0.0,
+      "title": "Stop 102 \u00b7 104 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260720_142525_00_906",
+      "link_icon": "ground"
+    }
+  ],
   "hotspots_2": [],
   "levels_1": [],
   "levels_2": [],
@@ -19,9 +42,10 @@
   "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
   "mobile_1": 5000,
   "mobile_2": 0,
-  "heading_offset": null,
+  "heading_offset": 291.5510724094762,
   "overlays": [],
   "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria13_WoodardBayShoreline/tiles/img_20260720_142701_00_907/",
   "alt_checked": true,
-  "alt": -21.0
+  "alt": -21.0,
+  "heading_confirmed": true
 }
