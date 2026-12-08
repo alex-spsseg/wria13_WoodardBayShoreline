@@ -1171,9 +1171,18 @@
       "alt": -20.14
     }
   ],
-  "basemap_type": "esri_tile_sp",
+  "basemap_type": "xyz_tile",
   "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
-  "overlays": [],
+  "overlays": [
+    {
+      "label": "Shoreline Modification Condition",
+      "url": "https://services7.arcgis.com/buuvDFFARQiOEbVZ/arcgis/rest/services/ECY_ShorelineModificationCondition_WoodardBay/FeatureServer/14",
+      "opacity": 1.0,
+      "default_on": false,
+      "type": "feature",
+      "popup": false
+    }
+  ],
   "forward_label": "",
   "backward_label": "",
   "field_visit_date": "2026-07-20"

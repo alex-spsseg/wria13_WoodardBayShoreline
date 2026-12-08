@@ -19,9 +19,10 @@
   "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
   "mobile_1": 5000,
   "mobile_2": 0,
-  "heading_offset": null,
+  "heading_offset": 174.1682839289664,
   "overlays": [],
   "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria13_WoodardBayShoreline/tiles/img_20260720_140007_00_890/",
   "alt_checked": true,
-  "alt": -20.72
+  "alt": -20.72,
+  "heading_confirmed": true
 }
