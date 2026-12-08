@@ -10,7 +10,30 @@
   "label_1": "IMG_20260720_131420_00_850 (2026/07/20)",
   "label_2": "",
   "autorotate": false,
-  "hotspots_1": [],
+  "hotspots_1": [
+    {
+      "yaw": 2.3949240237071105,
+      "pitch": 0.004422377494219133,
+      "title": "Stop 159 \u00b7 37 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260720_131337_00_849",
+      "link_icon": "ground"
+    },
+    {
+      "yaw": 5.1994976628036,
+      "pitch": 0.0017044592157252584,
+      "title": "Stop 157 \u00b7 58 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260720_131527_00_851",
+      "link_icon": "ground"
+    }
+  ],
   "hotspots_2": [],
   "levels_1": [],
   "levels_2": [],

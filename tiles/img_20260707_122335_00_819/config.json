@@ -32,6 +32,17 @@
       "pin_style": "label_hover",
       "target": "img_20260707_122504_00_820",
       "link_icon": "ground"
+    },
+    {
+      "yaw": 4.4948136927231905,
+      "pitch": -0.0,
+      "title": "Stop 95 \u00b7 105 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260707_122206_00_817",
+      "link_icon": "ground"
     }
   ],
   "hotspots_2": [],

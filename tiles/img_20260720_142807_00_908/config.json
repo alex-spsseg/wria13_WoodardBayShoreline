@@ -21,6 +21,17 @@
       "pin_style": "label_hover",
       "target": "img_20260720_142701_00_907",
       "link_icon": "ground"
+    },
+    {
+      "yaw": 5.913973092704186,
+      "pitch": 0.0004315160083541787,
+      "title": "Stop 102 \u00b7 152 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260720_142525_00_906",
+      "link_icon": "ground"
     }
   ],
   "hotspots_2": [],

@@ -43,6 +43,17 @@
       "pin_style": "label_hover",
       "target": "img_20260707_110912_00_743",
       "link_icon": "ground"
+    },
+    {
+      "yaw": 4.8912548600444925,
+      "pitch": 0.000807746399612691,
+      "title": "Stop 9 \u00b7 122 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260707_110405_00_739",
+      "link_icon": "ground"
     }
   ],
   "hotspots_2": [],

@@ -32,6 +32,28 @@
       "pin_style": "label_hover",
       "target": "img_20260707_113532_00_769",
       "link_icon": "ground"
+    },
+    {
+      "yaw": 1.5609448035345872,
+      "pitch": 0.0011206746201016151,
+      "title": "Stop 42 \u00b7 117 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260707_113850_00_772",
+      "link_icon": "ground"
+    },
+    {
+      "yaw": 4.288374104697183,
+      "pitch": -0.00021951968136323094,
+      "title": "Stop 38 \u00b7 149 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20260707_113450_00_768",
+      "link_icon": "ground"
     }
   ],
   "hotspots_2": [],
